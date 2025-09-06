@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hadi Is Here</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: url("https://files.catbox.moe/jr75fs.jpg") no-repeat center center fixed;
+      background-size: cover;
+      font-family: Arial, sans-serif;
+      color: white;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+
+    /* Loading Screen */
+    #loading {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      color: red;
+      font-size: 22px;
+      z-index: 9999;
+    }
+
+    .progress-bar {
+      width: 80%;
+      height: 20px;
+      background: #333;
+      border-radius: 10px;
+      margin-top: 20px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0;
+      background: linear-gradient(45deg, darkred, red,pink);
+      transition: width 0.1s;
+    }
+
+    .container {
+      display: none;
+      max-width: 400px;
+      margin: 40px auto;
+      padding: 15px;
+      border-radius: 15px;
+      background: rgba(0,0,0,0.6);
+      box-shadow: 0 0 15px rgba(0,0,0,0.8);
+    }
+
+    .logo {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin: 0 auto 15px;
+      display: block;
+      border: 3px solid red;
+      box-shadow: 0 0 15px darkred;
+    }
+
+    .title {
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .product {
+      background: rgba(255,255,255,0.1);
+      padding: 12px;
+      margin-bottom: 12px;
+      border-radius: 10px;
+      font-size: 15px;
+      line-height: 1.4em;
+      backdrop-filter: blur(5px);
+    }
+
+    .btn {
+      display: block;
+      width: 80%;
+      margin: 15px auto;
+      padding: 12px 20px;
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+      color: white;
+      background: linear-gradient(45deg, red, darkred);
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      box-shadow: 0 0 15px rgba(255,140,0,0.8);
+      transition: 0.3s;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(red;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div id="loading">
+  <div id="loading-text">Loading 0%</div>
+  <div class="progress-bar">
+    <div class="progress-fill" id="progress"></div>
+  </div>
+</div>
+
+<!-- Main Content -->
+<div class="container" id="main-content">
+  <img src="https://files.catbox.moe/jr75fs.jpg" class="logo">
+  <div class="title">List All Product Hadi Is Here</div>
+
+  <div class="product">Murid Bands WhatsApp : 5K</div>
+  <div class="product">Panel peterodactyl 1gb - unli : 1k - 3k</div>
+  <div class="product">Jas Bend :7K<br>Jas Unbend 5K<br>tergantung opsi nya</div>
+  <div class="product">APK malware/ransomware - : 15K</div>
+  <!-- Modal untuk detail & QR -->
+  <div id="modalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal" role="document">
+      <h3 id="modalTitle">Ini Unkuk Qris Nya👇</h3>
+      <div style="font-weight:600;margin-bottom:10px" id="modalPrice">Untuk Harga Sesuai Yang Anda Beli</div>
+      <div class="qr" id="qrArea">
+        <!-- Contoh QR placeholder; ganti dengan QR gambar Qris asli -->
+        <img src="https://files.catbox.moe/9bq5gp.jpg"?Jangan Lupa Stor Bukti tf Ke admin=QRIS" alt="QRIS" style="width:200px;height:200px;border-radius:8px;object-fit:cover">
+      </div>
+  </div>
+  
+  </script>
+<center>
+  <footer>Warning!! Sesudah Pembayaran Jangan Lupa stor bukti tf ke admin</footer>
+</center>
+</body>
+  
+  
+  <button class="btn" onclick="copyDana()">💳 Payment dikzmarket</button>
+  <a href="https://t.me/HadiCrashDevNiko" class="btn">📩 Minat? PV Sini</a>
+</div>
+
+  
+
+<script>
+  let progress = 0;
+  let interval = setInterval(() => {
+    progress++;
+    document.getElementById("loading-text").innerText = "Wait a Load" + progress + " %";
+    document.getElementById("progress").style.width = progress + "%";
+
+    if (progress >= 100) {
+      clearInterval(interval);
+      document.getElementById("loading").style.display = "none";
+      document.getElementById("main-content").style.display = "block";
+      document.body.style.overflow = "auto";
+    }
+  }, 30); // kecepatan loading
+
+    function copyDana() {
+    navigator.clipboard.writeText
+    ("6285706617937");
+    alert("Nomor Dana 6285706617937 berhasil disalin!");
+  }
+  
+  
+  
+  
+
+</script>
+<center>
+  <footer>©Powered By Hadi Is Here</footer>
+</center>
+</body>
+ <!-- Tombol Musik -->
+<button id="musicBtn">🎵</button>
+<!-- Audio -->
+<audio id="bgMusic" loop>
+  <source src="https://files.catbox.moe/eu7qe1.m4a" type="audio/mpeg">
+</audio>
+
+<script>
+  const musicBtn = document.getElementById("musicBtn");
+  const bgMusic = document.getElementById("bgMusic");
+
+  musicBtn.addEventListener("click", () => {
+    if (bgMusic.paused) {
+      bgMusic.play();
+      musicBtn.innerText = "Stop";
+    } else {
+      bgMusic.pause();
+      musicBtn.innerText = "Start";
+    }
+  });
+</script>
+
+</html>
